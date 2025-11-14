@@ -1,0 +1,25 @@
+{
+  "name": "smarthome",
+  "version": "1.0.0",
+  "description": "This implements smarthome subsystems for Lighting and Temperature",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "bcm-checker": "node startup/bcmchecker.js",
+    "runapp": "node src/app.js",
+    "start": "npm run bcm-checker && npm run runapp"
+  },
+  "author": "Theophilus Owiti",
+  "license": "ISC",
+  "dependencies": {
+    "azure-iot-device": "^1.18.3",
+    "azure-iot-device-http": "^1.14.3",
+    "colors": "^1.4.0",
+    "dotenv": "^17.2.3",
+    "node-dht-sensor": "^0.4.5",
+    "pigpio": "^3.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
